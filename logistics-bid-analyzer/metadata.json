@@ -1,0 +1,5 @@
+{
+  "name": "Logistics BID Analyzer",
+  "description": "Extracts structured data from logistics BID emails into CSV format for spreadsheet control.",
+  "requestFramePermissions": []
+}
